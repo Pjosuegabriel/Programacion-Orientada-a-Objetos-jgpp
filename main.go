@@ -42,7 +42,7 @@ func main() {
 
 	// Autenticación JWT y actualización encapsulada del estado del libro.
 	fmt.Println("\n3. Autenticación con JWT y Préstamo de Libro:")
-	lector := usuarios["USR03"]
+	lector := usuarios["USU03"]
 	token, err := lector.GenerarTokenSesion()
 	if err != nil {
 		fmt.Println("Error al generar token:", err)
