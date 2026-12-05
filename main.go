@@ -10,7 +10,7 @@ func imprimirFicha(recurso biblioteca.RecursoDigital) {
 }
 
 func main() {
-	fmt.Println("=== SISTEMA DE GESTIÓN DE LIBROS ELECTRÓNICOS (VS CODE) ===")
+	ffmt.Println("=== BIBLIOTECA DIGITAL UIDE ===")
 
 	// Array de tamaño fijo para formatos de libros digitales
 	var formatosSoportados [3]string = [3]string{"PDF", "EPUB", "iBA"}
